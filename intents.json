@@ -1,0 +1,101 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey there",
+        "start",
+        "greetings",
+        "what's up"
+      ],
+      "responses": [
+        "Hey rider! What motorcycle issue or modification can I help you with today?",
+        "Greetings! Ready to tune, troubleshoot, or customize your motorcycle?"
+      ]
+    },
+    {
+      "tag": "oil_change",
+      "patterns": [
+        "when should i change engine oil",
+        "engine oil interval",
+        "how often to replace oil",
+        "oil change schedule",
+        "which engine oil should i use"
+      ],
+      "responses": [
+        "For most modern singles (like 300cc-400cc bikes), replace fully synthetic engine oil every 5,000 to 7,500 km, or every 6 months. For mineral or semi-synthetic oils, change every 3,000 km.",
+        "Engine oil should generally be changed every 4,000 to 6,000 km. Always replace the oil filter along with the oil to avoid circulating metal shavings."
+      ]
+    },
+    {
+      "tag": "tire_pressure",
+      "patterns": [
+        "what should my tire pressure be",
+        "recommended psi",
+        "air pressure front and rear",
+        "how much air in tires"
+      ],
+      "responses": [
+        "For standard road riding, front tire pressure should typically sit between 28-30 PSI (cold), and rear tire pressure between 32-34 PSI (or 36 PSI with a pillion).",
+        "Keep front pressure around 29 PSI and rear around 33 PSI cold. Check pressures weekly using a reliable gauge before the tires heat up."
+      ]
+    },
+    {
+      "tag": "chain_maintenance",
+      "patterns": [
+        "how to clean and lube chain",
+        "chain slack adjustment",
+        "how often should i lube motorcycle chain",
+        "chain loose noise"
+      ],
+      "responses": [
+        "Clean and lubricate your drive chain every 500 km (or immediately after rain). Maintain 20-30 mm of free play/slack at the mid-span of the lower run.",
+        "Use kerosene or dedicated O-ring safe chain cleaner, scrub with a grunge brush, wipe completely dry, then apply chain lube evenly to the inner links."
+      ]
+    },
+    {
+      "tag": "battery_issues",
+      "patterns": [
+        "bike won't start clicking sound",
+        "battery dead",
+        "instrument cluster flickering",
+        "self starter not working",
+        "how to check motorcycle battery"
+      ],
+      "responses": [
+        "A rapid clicking noise when pressing the starter button usually indicates insufficient battery voltage. Check terminal connections for corrosion, then test battery resting voltage (should be 12.6V+).",
+        "If the display resets or clicks without cranking, your battery is likely below 12.2V. Attempt a trickle charge or jump start using a 12V supply (ensure donor vehicle engine is OFF)."
+      ]
+    },
+    {
+      "tag": "cafe_racer_mods",
+      "patterns": [
+        "how to build a cafe racer",
+        "cafe racer modifications",
+        "what parts do i need for cafe racer look",
+        "handlebar conversion cafe racer",
+        "strip bike to cafe racer"
+      ],
+      "responses": [
+        "Key cafe racer conversion steps: 1) Install low clip-on handlebars or clubman bars, 2) Fit bar-end mirrors, 3) Swap to a flat tuck-and-roll bench seat or rear cowl, 4) Tidy the tail section, and 5) Switch to a high-flow conical air filter with re-jetting or ECU tuning.",
+        "A classic cafe racer build focuses on visual lightness: lower the front cockpit with clip-ons, shorten front and rear fenders, install a minimalist round LED headlight, and clean up the subframe."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "see you",
+        "thanks bye",
+        "exit",
+        "quit"
+      ],
+      "responses": [
+        "Ride safe and keep the rubber side down! Let me know if you need more tuning advice.",
+        "Catch you later! Keep your chain lubed and your tires pumped."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "good morning", "start session", "help me out"
+      ],
+      "responses": [
+        "Welcome to MotoBot Diagnostics. State your mechanical symptom or modification query.",
+        "System online. Ready to analyze two-wheeler telemetry, maintenance cycles, and custom builds."
+      ]
+    },
+    {
+      "tag": "oil_maintenance",
+      "patterns": [
+        "when should i change engine oil", "engine oil service interval",
+        "recommended oil grade", "how often to replace engine oil",
+        "oil change schedule for 400cc", "black dirty oil in engine"
+      ],
+      "responses": [
+        "Fully synthetic 10W-50/15W-50 oils generally require replacement every 5,000 to 7,500 km or 6 months. Always replace the spin-on or cartridge oil filter and torque the drain bolt to spec.",
+        "Engine oil degrades via thermal breakdown and fuel dilution. Inspect level via sight glass cold; replace oil and crush washer every 5,000 km."
+      ]
+    },
+    {
+      "tag": "tire_telemetry",
+      "patterns": [
+        "what cold tire pressure should i maintain", "tire psi specs",
+        "front and rear air pressure", "recommended tire pressure for wet riding",
+        "uneven tire wear patterns"
+      ],
+      "responses": [
+        "Maintain cold pressure: 28-30 PSI (front) and 32-34 PSI (rear solo) or 36 PSI (with pillion/luggage). Inspect tread depth across center and shoulder wear indicators.",
+        "Check tire pressure weekly with a calibrated digital gauge. Under-inflation leads to sluggish turn-in and shoulder cupping."
+      ]
+    },
+    {
+      "tag": "chain_drive_service",
+      "patterns": [
+        "how to clean and lube drive chain", "drive chain slack adjustment",
+        "free play measurement for chain", "chain clanking on swingarm",
+        "o-ring x-ring chain maintenance"
+      ],
+      "responses": [
+        "Clean drive chain every 500 km using kerosene or an O-ring safe solvent. Set slack to 20-30 mm at the tightest point on the lower run, then coat inner roller plates with synthetic lube.",
+        "Excessive chain slack causes snatchy throttle response and swingarm slider wear. Loosen axle nut, adjust tension adjusters symmetrically via alignment marks, and torque axle."
+      ]
+    },
+    {
+      "tag": "electrical_diagnostics",
+      "patterns": [
+        "starter clicking bike wont crank", "dead battery symptoms",
+        "instrument console resets on crank", "parasitic battery drain",
+        "multimeter voltage check for motorcycle"
+      ],
+      "responses": [
+        "Rapid starter solenoid clicking indicates battery terminal voltage drop below ~10.5V under load. Measure open-circuit voltage: >12.6V is fully charged; <12.0V indicates deep discharge or dead cell.",
+        "Check battery terminals for lead-sulfate corrosion and verify ground wire integrity to the engine case before replacing the starter motor."
+      ]
+    },
+    {
+      "tag": "cafe_racer_engineering",
+      "patterns": [
+        "cafe racer conversion checklist", "how to lower handlebar clipons",
+        "custom subframe modification cafe racer", "pod filter air box removal tuning",
+        "tail tidy and flat seat install"
+      ],
+      "responses": [
+        "Core cafe racer architecture: 1) Low clip-ons/clubman bars, 2) Horizontal frame line aligning tank bottom to flat tuck-and-roll cowl, 3) Rear-set footpegs for aggressive ergonomics, 4) Free-flowing exhaust with corresponding ECU fuel map adjustment.",
+        "Replacing the stock airbox with conical pod filters alters intake velocity. Ensure proper carb re-jetting or ECU remapping to prevent lean misfires at wide-open throttle."
+      ]
+    },
+    {
+      "tag": "exit",
+      "patterns": [
+        "exit", "quit", "bye", "shutdown", "thanks goodbye"
+      ],
+      "responses": [
+        "Session terminated. Ride defensively and monitor your dash gauges.",
+        "Diagnostics closed. Maintain your machine and enjoy the road."
+      ]
+    }
+  ]
+}
