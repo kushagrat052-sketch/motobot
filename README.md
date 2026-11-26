@@ -62,6 +62,7 @@ python evaluate.py
 ```
 
 The deployed chatbot uses Logistic Regression; the comparison script is an evaluation utility and does not change the model used by the app.
+
 ---
 
 ## 🛠️ Installation & Execution
