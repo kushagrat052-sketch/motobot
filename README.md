@@ -31,10 +31,10 @@ An end-to-end Natural Language Processing (NLP) pipeline that provides automated
                                  │
                                  ▼
   +-------------------------------------------------------------+
-  |       Softmax Probability Classifier (Logistic / SVM)       |
+  |                Logistic Regression Classifier              |
   +-------------------------------------------------------------+
                                  │
-                   Confidence Check (τ >= 0.28)
+                   Confidence Check (max probability >= 0.22)
                    ├─── YES ───► Extract Response for Class
                    └─── NO  ───► Out-of-Distribution Fallback
 ```
@@ -55,16 +55,13 @@ $$P(y = k \mid \mathbf{x}) = \frac{e^{\mathbf{w}_k^T \mathbf{x} + b_k}}{\sum_{j=
 
 ## 📊 Empirical Benchmarking
 
-Evaluating across candidate classifiers on an 80/20 stratified split:
+`evaluate.py` compares Logistic Regression, Linear SVM, and Multinomial Naive Bayes using a stratified 75/25 train/test split (random state 42). It reports test accuracy and macro F1 for each model and saves a confusion matrix for the best model. Run the script to generate metrics for the current dataset:
 
-| Classifier | Accuracy | Precision (Macro) | Recall (Macro) | Macro $F_1$-Score |
-| :--- | :--- | :--- | :--- | :--- |
-| **Multinomial Logistic Regression** | **94.1%** | **0.95** | **0.94** | **0.94** |
-| Linear Support Vector Machine | 91.8% | 0.92 | 0.91 | 0.91 |
-| Multinomial Naive Bayes | 85.3% | 0.88 | 0.85 | 0.86 |
+```bash
+python evaluate.py
+```
 
-*To reproduce these metrics and generate `assets/confusion_matrix.png`, execute `python evaluate.py`.*
-
+The deployed chatbot uses Logistic Regression; the comparison script is an evaluation utility and does not change the model used by the app.
 ---
 
 ## 🛠️ Installation & Execution
