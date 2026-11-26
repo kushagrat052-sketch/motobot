@@ -71,7 +71,7 @@ Evaluating across candidate classifiers on an 80/20 stratified split:
 
 ### 1. Clone & Set Up Environment
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/motobot.git
+git clone https://github.com/kushagrat052-sketch/motobot.git
 cd motobot
 python -m venv venv
 # On Windows:
